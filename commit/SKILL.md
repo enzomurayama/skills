@@ -29,7 +29,7 @@ If any condition fails or you are unsure (the description is empty, the merge st
 unknown, a change only partly fits), do not commit here: follow the `branch` skill, which
 decides where the commit goes. Never stretch the purpose to make a change fit.
 
-## Project Rules
+## Rules
 
 - **One commit per logical change**: never combine unrelated fixes or features. Three independent changes = three commits.
 - **Only commit files you changed**: never pull in unrelated files from concurrent sessions.
