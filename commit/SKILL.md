@@ -33,6 +33,7 @@ decides where the commit goes. Never stretch the purpose to make a change fit.
 
 - **One commit per logical change**: never combine unrelated fixes or features. Three independent changes = three commits.
 - **Only commit files you changed**: never pull in unrelated files from concurrent sessions.
+- **Lowercase**: write the whole message, title and body, in lowercase. Use uppercase only where the word requires it: acronyms (API, PR, CPF, RG), and code identifiers or paths as they are spelled (`README.md`, `getUserId`). The one exception: the body starts with an uppercase letter.
 - **Always include a body**: no title-only commits. Explain what and why in a single paragraph of at most 5 lines (wrapped at ~72 characters).
 - **`merge` type**: use `merge` (not a merge commit) when merging a feature branch.
 - **Sequence commits** to maximise option value: foundational infrastructure first, then features that build on it.
@@ -45,10 +46,10 @@ All on `feat/alert-thread-replies`, checked as not merged, with the description
 **Serves the purpose: commit here.** The feature itself:
 
 ```
-feat(alerts): Add Slack thread replies for alert updates
+feat(alerts): add slack thread replies for alert updates
 
 When an alert is updated or resolved, post a reply to the original
-Slack thread instead of creating a new message. This keeps related
+slack thread instead of creating a new message. this keeps related
 notifications grouped together.
 ```
 
@@ -56,18 +57,19 @@ notifications grouped together.
 same work; the type is `fix`, but the purpose decides the branch, not the type:
 
 ```
-fix(alerts): Fall back to a new message when the thread is gone
+fix(alerts): fall back to a new message when the thread is gone
 
-If the original Slack message was deleted, the reply failed and the
-update was lost. Post a new message instead.
+If the original slack message was deleted, the reply failed and the
+update was lost. post a new message instead.
 ```
 
 **Simple change, unrelated: commit here.** A typo noticed in the README:
 
 ```
-docs(readme): Fix typo in install command
+docs(readme): fix typo in install command
 
-The install command had "npm instal", which fails when copied.
+The install command in `README.md` had "npm instal", which fails
+when copied.
 ```
 
 **Not simple, unrelated: do not commit here.** A timeout bug in the login flow, noticed while
