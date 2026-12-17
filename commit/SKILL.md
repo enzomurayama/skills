@@ -22,7 +22,7 @@ Commit on the current branch only when **all** of these hold:
      the branch's work needs it to be complete or correct, fixes and refactors included.
      A change merely noticed along the way does not serve it. The default branch has no
      purpose, so nothing qualifies this way there.
-   - **It is a simple change** (a typo, a one-line tweak, a config bump), even if unrelated
+   - **It is a simple change** (a typo, a one-line tweak, a config bump: one that does not change behavior, touches only a few lines, and needs no explanation beyond the title), even if unrelated
      to the purpose, including on `main`.
 
 If any condition fails or you are unsure (the description is empty, the merge status is

@@ -34,7 +34,7 @@ simple change (rule 3 below).
    apply rules 3 to 5 from there. If the pull cannot fast-forward, stop and ask.
 2. **The task serves the current branch's purpose**, fixes and refactors the work needs
    included: stay here.
-3. **Simple change** (a typo, a one-line tweak, a config bump), even if unrelated: stay on
+3. **Simple change** (a typo, a one-line tweak, a config bump: one that does not change behavior, touches only a few lines, and needs no explanation beyond the title), even if unrelated: stay on
    the current branch, including `main`.
 4. **Serves another open branch** (local or remote, not merged): tell the user which one and
    ask before moving there.
